@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Grace Kwon</title>
+<meta name="description" content="Grace Kwon, product designer in North America. Case studies in AI products, design QA and information architecture.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Inconsolata:wght@400;600&family=Gaegu:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+.rd{position:absolute;opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.site{padding:40px 186px 28px 40px;font-family:Pretendard Variable,Pretendard,Inter,sans-serif;color:#111111}
+.cover{position:relative;padding:14px;background:#EBEBEB;border:1px solid #D8D8D8;border-radius:30px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 18px 40px rgba(0,0,0,.10)}
+.cover .dash{position:absolute;inset:6px;border:1px dashed #CFCFCF;border-radius:25px;pointer-events:none}
+.inner{position:relative;z-index:3;display:flex;gap:18px;align-items:stretch;min-height:820px}
+.panel{width:340px;flex:none;position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:28px 24px 24px;background:#FAFAFA;border:1px solid #E0E0E0;border-radius:16px;box-shadow:0 3px 0 -1px #fff,0 4px 0 -1px #D6D6D6}
+.panel .role{display:flex;flex-direction:column;align-items:center;gap:8px}
+.panel .role i{width:20px;height:2px;background:#00A6A9;display:block}
+.panel .role span{max-width:220px;font:600 11px 'Space Grotesk',sans-serif;letter-spacing:.1em;text-transform:uppercase;line-height:1.5;color:#5C5C5C}
+.ph2{position:relative;margin-top:14px}
+.ph2 .tp{position:absolute;top:-10px;left:50%;width:64px;height:20px;margin-left:-32px;background:rgba(191,227,228,.85);transform:rotate(-3deg);z-index:2}
+.ph2 .im{width:220px;height:190px;border:6px solid #fff;border-radius:4px;background:#EDEDED;box-shadow:0 0 0 1px #E0E0E0,0 6px 16px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:center;font-size:13px;color:#5C5C5C}
+.panel .nm{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:600;letter-spacing:-.01em;margin-top:8px}
+.panel .tg{font-size:14px;line-height:1.45;color:#5C5C5C;margin-top:-8px}
+.icr{display:flex;gap:8px}
+.ic{width:36px;height:36px;border:1px solid #E0E0E0;border-radius:10px;background:#fff;color:#111111;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;text-decoration:none}
+.btnr{width:100%;display:flex;gap:8px;margin-top:auto}
+.btnr a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border:1px solid #E0E0E0;border-radius:10px;background:#fff;font-size:13px;font-weight:500;text-decoration:none;color:#111111}
+.btnr a.pri{background:#00A6A9;border-color:#00A6A9;color:#fff}
+.sp{position:absolute;left:333px;width:60px;height:18px;border:1px solid #C2C2C2;border-radius:9px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12);z-index:4}
+.tab{position:absolute;display:flex;align-items:center;white-space:nowrap;padding-left:18px;font:500 13px 'Space Grotesk',Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#1F2A2A;background:#E6F5F5;border:1px solid #BFE3E4;border-left:none;border-radius:0 12px 12px 0;width:128px;height:46px;right:-124px;z-index:1;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.tab:hover{transform:translateX(10px)}
+.tab.on{background:#fff;color:#111111;width:146px;height:54px;right:-128px;z-index:6;font-weight:600}
+.tab.on:hover{transform:none}
+.rp{flex:1;min-width:0;display:flex;flex-direction:column;min-height:820px}
+.foot2{padding:14px 4px 0;font-size:12px;color:#5C5C5C}
+@media (prefers-reduced-motion:reduce){.tab{transition:none}}
+
+.mono{font-family:Inconsolata,'Courier New',monospace;letter-spacing:.04em}
+.win{background:#fff;border:1px solid #111;flex:1;display:flex;flex-direction:column}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;border-bottom:1px solid #111;font-size:14px}
+.idx{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #111}
+.idx label{cursor:pointer;display:flex;gap:10px;padding:12px 16px;font-size:14px;border-right:1px solid #E4E4E4;color:#5C5C5C;transition:background .15s}
+.idx label:last-child{border-right:none}
+.idx label:hover{background:#E6F5F5}
+.pg{display:none;flex:1;flex-direction:column;animation:turn .4s cubic-bezier(.2,.8,.2,1) both;transform-origin:left center}
+@keyframes turn{from{opacity:0;transform:perspective(1400px) rotateY(-8deg) translateX(10px)}to{opacity:1;transform:none}}
+.sec{padding:26px 28px 16px;border-bottom:1px solid #111}
+.kv{display:grid;grid-template-columns:130px 1fr;padding:14px 28px;border-bottom:1px solid #E4E4E4;font-size:16px}
+.kv span:first-child{font-size:13px;color:#5C5C5C;text-transform:uppercase}
+details{border-bottom:1px solid #E4E4E4}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:38px 56px 1fr;padding:13px 28px;font-size:16px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:#E6F5F5}
+summary .m:before{content:"[+]"}
+details[open] summary .m:before{content:"[\2212]"}
+details[open] summary{background:#E6F5F5}
+details[open] summary .m,details[open] summary .q{color:#006F72}
+.a{padding:4px 28px 18px 122px;color:#46646A;font-size:15px;line-height:1.75;background:#E6F5F5}
+.chip{display:inline-block;padding:3px 8px;border:1px solid #111;font-size:12px;margin:0 3px 4px 0}
+.chip.on{background:#00A6A9;border-color:#00A6A9;color:#fff}
+.ft{margin-top:auto;border-top:1px solid #111;padding:12px 28px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.btn{cursor:pointer;display:inline-block;padding:6px 14px;border:1px solid #111;background:#fff}
+.btn:hover{background:#E6F5F5}
+.btn.off{opacity:.3;pointer-events:none}
+.tr{display:grid;grid-template-columns:110px 1fr 110px;padding:14px 28px;border-bottom:1px solid #E4E4E4;font-size:16px}
+#a1:checked ~ div .pg1{display:flex}
+#a1:checked ~ div .idx .n1{background:#00A6A9;color:#fff}
+#a1:focus-visible ~ div .idx .n1{outline:2px solid #006F72;outline-offset:-3px}
+#a2:checked ~ div .pg2{display:flex}
+#a2:checked ~ div .idx .n2{background:#00A6A9;color:#fff}
+#a2:focus-visible ~ div .idx .n2{outline:2px solid #006F72;outline-offset:-3px}
+#a3:checked ~ div .pg3{display:flex}
+#a3:checked ~ div .idx .n3{background:#00A6A9;color:#fff}
+#a3:focus-visible ~ div .idx .n3{outline:2px solid #006F72;outline-offset:-3px}
+#a4:checked ~ div .pg4{display:flex}
+#a4:checked ~ div .idx .n4{background:#00A6A9;color:#fff}
+#a4:focus-visible ~ div .idx .n4{outline:2px solid #006F72;outline-offset:-3px}
+
+
+
+details[open] summary,summary:hover{background:none}
+details{border-bottom:none}
+.lab{font:600 12px/1.3 'Space Grotesk',Pretendard Variable,Pretendard,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5C5C5C}
+.qt{font:600 15px/1.4 'Space Grotesk',Pretendard Variable,Pretendard,Inter,sans-serif;color:#111}
+.hw{font:400 21px/1.3 'Gaegu','Nanum Pen Script','Caveat',cursive;color:#111}
+.hw.m{color:#8A8A8A}
+.qn{font:600 12px Inconsolata,monospace;letter-spacing:.06em;color:#006F72}
+
+.r{display:grid;grid-template-columns:210px 1px 1fr;column-gap:26px;padding:13px 28px;border-bottom:1px solid #E4E4E4;align-items:baseline}
+.r i{background:#E4E4E4;align-self:stretch;width:1px}
+.q2{grid-template-columns:300px 1px 1fr}
+.th{border-bottom:1px solid #111}
+.sec{border-bottom:2px solid #111}
+.pf,.qa{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;padding:6px 28px 14px}
+.pf .r,.qa .r{grid-template-columns:1fr;row-gap:6px;padding:14px 0!important;border-bottom:1px dotted #9A9A9A;align-items:start}
+.pf .r i,.qa .r i{display:none}
+.pf .r.fw{grid-column:1/-1}
+.pf .hw,.qa .hw{font-size:24px;line-height:1.25}
+.qa details{border:none}
+
+
+.ph{background:#EEF0F0;background-image:repeating-linear-gradient(45deg,transparent 0 9px,rgba(255,255,255,.75) 9px 10px);border:1px solid #111;display:flex;align-items:center;justify-content:center;color:#7A8484;font:12px Inconsolata,monospace;letter-spacing:.04em}
+.p1{display:grid;grid-template-columns:1fr 262px;column-gap:0}
+.p1 .pf{padding-right:22px}
+.pfo{padding:20px 28px 14px 0;display:flex;flex-direction:column;gap:14px;border-left:1px dotted #9A9A9A;padding-left:22px;margin:6px 0 14px}
+.cap{display:flex;justify-content:space-between;font:12px Inconsolata,monospace;letter-spacing:.05em;color:#5C5C5C;margin-top:6px}
+.qa .r.wp{grid-template-columns:1fr 92px!important;column-gap:16px}
+.qa .r.wp>span:first-child{grid-column:1}
+.qa .r.wp .hw{grid-column:1}
+.qa .r.wp .ph{grid-column:2;grid-row:1/3;width:92px;height:70px;font-size:11px}
+.r.wph{grid-template-columns:210px 1px 1fr 64px;align-items:center}
+.r.wph .ph{width:64px;height:48px;font-size:10px}
+
+/* R4 layout pass: layout only, uses existing tokens */
+.eh{padding:26px 28px 16px;border-bottom:2px solid #111}
+.ek{font:400 13px Inconsolata,'Courier New',monospace;letter-spacing:.04em;color:#006F72}
+.et{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1;margin-top:8px}
+.ed{color:#5C5C5C;font-size:16px;margin-top:8px}
+.eg{display:grid;grid-template-columns:1fr 262px;flex:1}
+.em{padding:6px 28px 14px}
+.er{border-left:1px dotted #9A9A9A;padding:20px 28px 14px 22px;display:flex;flex-direction:column;gap:14px}
+.f3{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px dotted #9A9A9A}
+.f3>div{padding:14px 16px 14px 0}
+.f3>div+div{border-left:1px dotted #9A9A9A;padding-left:16px}
+.f1{padding:14px 0;border-bottom:1px dotted #9A9A9A;display:grid;row-gap:6px}
+.f1:last-child{border-bottom:none}
+.f1 .hw,.f3 .hw{font-size:24px;line-height:1.25}
+.f3 .lab,.f1 .lab{display:block;margin-bottom:6px}
+.eb{padding:10px 28px;border-bottom:1px solid #E4E4E4}
+.q2c{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;padding:4px 28px 12px;flex:1;align-content:start}
+.qi{display:grid;grid-template-columns:40px 1fr;column-gap:0;padding:11px 0;border-bottom:1px dotted #9A9A9A;align-items:start}
+.qi .qn{padding-top:3px}
+.qi{align-content:start}
+.qi .hw{font-size:20px;line-height:1.25;margin-top:4px}
+.qi.wp{grid-template-columns:40px 1fr 92px;column-gap:0}
+.qi.wp .ph{grid-column:3;grid-row:1/3;width:80px;height:62px;font-size:11px;margin-left:12px}
+.tg2{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;padding:16px 28px 12px;row-gap:14px;flex:1;align-content:start}
+.tc .ph{height:96px;width:100%}
+.tc .row{display:grid;grid-template-columns:70px 1fr;column-gap:10px;padding-top:8px;align-items:baseline}
+.tc .hw{font-size:22px;line-height:1.25}
+.tc .lab.m2{display:block;margin-top:2px}
+.lg{display:grid;row-gap:4px;padding:14px 0;border-top:1px dotted #9A9A9A}
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div style="background:#F7F7F7;max-width:1440px;width:100%;min-height:400px"><input class="rd" type="radio" name="a" id="a1" checked aria-label="Page 1"><input class="rd" type="radio" name="a" id="a2" aria-label="Page 2"><input class="rd" type="radio" name="a" id="a3" aria-label="Page 3"><input class="rd" type="radio" name="a" id="a4" aria-label="Page 4"><div><div class="site"><div class="cover"><span class="dash"></span><a href="../" class="tab" style="top:52px">Home</a><a href="../work/" class="tab" style="top:101px">Work</a><a href="../study-group/" class="tab" style="top:150px">Study group</a><a href="../about/" class="tab on" style="top:199px" aria-current="page">About</a><a href="mailto:g.kwonhaeyoung@gmail.com" class="tab" style="top:256px">Contact</a><span class="sp" style="top:96px"></span><span class="sp" style="top:138px"></span><span class="sp" style="top:180px"></span><span class="sp" style="bottom:96px"></span><span class="sp" style="bottom:138px"></span><span class="sp" style="bottom:180px"></span><div class="inner"><div class="panel">
+<div class="role"><i></i><span>Product designer,<br>North America</span></div>
+<div class="ph2"><span class="tp"></span><div class="im">Photo</div></div>
+<div class="nm">Grace Kwon</div>
+<div class="tg">Product designer at my desk,<br>study group founder beyond it.</div>
+<div class="icr"><a href="#" aria-label="LinkedIn" class="ic">in</a>
+<a href="mailto:g.kwonhaeyoung@gmail.com" aria-label="Email" class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></a>
+<a href="#" aria-label="Book a coffee chat" class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></a>
+<a href="#" aria-label="Website" class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg></a></div>
+<div class="btnr"><a href="#">&#8595; Resume</a><a href="mailto:g.kwonhaeyoung@gmail.com" class="pri">Contact</a></div>
+</div><div class="rp"><div class="win">
+<div class="hd mono"><span style="font-weight:700">ARCHIVE_ME.LOG</span><span style="color:#5C5C5C">UPDATED 2026.12.10 &nbsp;|&nbsp; SAMPLE COPY</span></div>
+<div class="idx mono"><label class="n1" for="a1"><span>01</span><span>PROFILE</span></label><label class="n2" for="a2"><span>02</span><span>100 Q&amp;A</span></label><label class="n3" for="a3"><span>03</span><span>TASTE</span></label><label class="n4" for="a4"><span>04</span><span>CONTACT</span></label></div>
+<div class="pg pg1"><div class="eh"><div class="ek">01 PROFILE</div><div class="et">Grace Kwon</div><div class="ed">One line about me goes here. [Sample copy]</div></div>
+<div class="eg"><div class="em"><div class="f3"><div><span class="lab">Role</span><span class="hw">Product designer</span></div><div><span class="lab">Base</span><span class="hw">Toronto</span></div><div><span class="lab">Status</span><span class="hw">Freelance</span></div></div>
+<div class="f1"><span class="lab">Tools</span><span class="hw">Figma, Framer, Claude</span></div>
+<div class="f1"><span class="lab">Values</span><span class="hw">Curiosity, Accessibility, Connection</span></div>
+<div class="f1"><span class="lab">Mood</span><span class="hw m">[set per day, sample]</span></div></div>
+<div class="er"><div><div class="ph" style="height:290px">PHOTO 01 &middot; PORTRAIT 3:4</div><div class="cap"><span>CAPTION / YEAR</span><span>OPTIONAL</span></div></div><div><div class="ph" style="height:140px">PHOTO 02 &middot; DESK 4:3</div><div class="cap"><span>CAPTION / PLACE</span><span>OPTIONAL</span></div></div></div></div>
+<div class="ft"><span class="btn mono off">&lt; PREV</span><span class="mono">01 / 04</span><label class="btn mono" for="a2">NEXT &gt;</label></div></div>
+<div class="pg pg2"><div class="eh"><div class="ek">02 100 Q&amp;A (CLICK TO EXPAND)</div></div><div class="eb"><span class="chip mono on">01-10</span><span class="chip mono">11-20</span><span class="chip mono">21-30</span><span class="chip mono">31-40</span><span class="chip mono">41-50</span><span class="chip mono">51-60</span><span class="chip mono">61-70</span><span class="chip mono">71-80</span><span class="chip mono">81-90</span><span class="chip mono">91-100</span></div><div class="q2c"><div class="qi"><span class="qn">Q01</span><span class="qt">What one word describes me?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi wp"><span class="qn">Q02</span><span class="qt">A film or book I keep going back to?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span><div class=ph>PHOTO</div></div><div class="qi wp"><span class="qn">Q03</span><span class="qt">What does a good morning look like?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span><div class=ph>PHOTO</div></div><div class="qi"><span class="qn">Q04</span><span class="qt">What am I curious about right now?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi"><span class="qn">Q05</span><span class="qt">Something I changed my mind about?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi"><span class="qn">Q06</span><span class="qt">A tool I could not work without?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi"><span class="qn">Q07</span><span class="qt">What do I do when I am stuck?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi wp"><span class="qn">Q08</span><span class="qt">A place that feels like home?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span><div class=ph>PHOTO</div></div><div class="qi"><span class="qn">Q09</span><span class="qt">A small habit I am proud of?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div><div class="qi"><span class="qn">Q10</span><span class="qt">Where do I see myself in ten years?</span><span class="hw" style="grid-column:2">[Sample copy] One or two lines in my own words. Replace with a real answer.</span></div></div>
+<div class="ft"><label class="btn mono" for="a1">&lt; PREV</label><span class="mono">02 / 04</span><label class="btn mono" for="a3">NEXT &gt;</label></div></div>
+<div class="pg pg3"><div class="eh"><div class="ek">03 TASTE FILES</div><div class="et" style="font-size:28px">What I keep around</div></div><div class="tg2"><div class="tc"><div class="ph">PHOTO</div><div class="row"><span class="lab" style="color:#006F72">FILM</span><span><span class="hw">Placeholder title</span><span class="lab m2">year</span></span></div></div><div class="tc"><div class="ph">PHOTO</div><div class="row"><span class="lab" style="color:#006F72">BOOK</span><span><span class="hw">Placeholder title</span><span class="lab m2">year</span></span></div></div><div class="tc"><div class="ph">PHOTO</div><div class="row"><span class="lab" style="color:#006F72">ALBUM</span><span><span class="hw">Placeholder title</span><span class="lab m2">year</span></span></div></div><div class="tc"><div class="ph">PHOTO</div><div class="row"><span class="lab" style="color:#006F72">PLACE</span><span><span class="hw">Placeholder place</span><span class="lab m2">city</span></span></div></div><div class="tc"><div class="ph">PHOTO</div><div class="row"><span class="lab" style="color:#006F72">OBJECT</span><span><span class="hw">Placeholder object</span><span class="lab m2">note</span></span></div></div></div>
+<div class="ft"><label class="btn mono" for="a2">&lt; PREV</label><span class="mono">03 / 04</span><label class="btn mono" for="a4">NEXT &gt;</label></div></div>
+<div class="pg pg4"><div class="eh"><div class="ek">04 CONTACT LOG</div><div class="et" style="font-size:28px">Leave a note</div></div>
+<div class="eg"><div class="em"><div class="f1"><span class="lab">Channel</span><span class="hw">Email only. No public wall, so no spam and nothing personal on display.</span></div><div class="f1"><span class="lab">Address</span><span class="hw m">[placeholder]</span></div><div style="padding:20px 0"><span class="btn mono" style="background:#00A6A9;border-color:#00A6A9;color:#fff">WRITE A NOTE &gt;</span></div></div>
+<div class="er"><div class="lg"><span class="lab">2026.12.10</span><span class="hw">First entry. Page created. [Sample]</span></div></div></div>
+<div class="ft"><label class="btn mono" for="a3">&lt; PREV</label><span class="mono">04 / 04</span><span class="btn mono off">NEXT &gt;</span></div></div>
+</div></div></div></div><div class="foot2">&copy; 2026 Grace Kwon &nbsp;&middot;&nbsp; Sample copy on this board.</div></div></div></div>
+</body>
+</html>
