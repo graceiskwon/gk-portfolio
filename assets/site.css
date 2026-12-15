@@ -1,6 +1,7 @@
 
 .pri,.n1{color:#111111 !important}
 h1 .tc{vertical-align:baseline !important}
+.tabon,.tabx,.tab{text-decoration:none !important}
 .pri svg,.n1 svg{stroke:#111111}
 /* full width: binder fills the window, tabs keep their overhang */
 [style*="max-width:1440px"]{max-width:none !important}
